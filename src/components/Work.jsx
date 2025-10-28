@@ -3,9 +3,9 @@ import { projectData } from '../assets/assets'
 
 const Work = () => {
   return (
-    <div id='work' className='py-20'>
+    <div id='work' className='py-12'>
        <div className='max-w-7xl mx-auto px-6 py-6'>
-        <div className='mb-12 sm:mb-16 text-center px-4'>
+        <div className='mb-12 sm:mb-16 text-center px-4 '>
             <h2 className='text-3xl sm:text-4xl md:text-5xl font-bold text-slate-700 leading-tight'>
                 Featured
                 <span className='text-teal-600'>Projects</span>

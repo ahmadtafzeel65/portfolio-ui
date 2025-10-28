@@ -3,14 +3,14 @@ import { FaArrowRight } from 'react-icons/fa'
 
 const Contact = () => {
   return (
-    <div id='contact' className='py-20'>
+    <div id='contact' className='py-12'>
         <div className='text-center mb-16'>
             <h1 className='text-4xl lg:text-5xl font-bold mb-6'>Get In 
                 <span className='text-teal-800'>Touch</span></h1>
                 <p className='mb-2'>Have a project in mind or want to discuss potential opportunities?</p>
         </div>
         <div className='max-w-3xl mx-auto'>
-            <form className='space-y-6 px-6 mb-2'>
+            <form className='space-y-6 px-6 mb-4'>
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                     <div>
                         <input 

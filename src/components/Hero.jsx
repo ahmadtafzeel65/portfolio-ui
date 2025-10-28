@@ -6,7 +6,7 @@ import { assets } from '../assets/assets'
 const Hero = () => {
   return (
     <div id='home' className='min-h-screen flex items-center pt-16'>
-        <div className='max-w-7xl mx-auto px-6 py-20'>
+        <div className='max-w-7xl mx-auto px-6 py-12'>
             <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'>
                  
                 <div className='text-center lg:text-left'>
@@ -18,7 +18,7 @@ const Hero = () => {
                     <p className='text-xl text-zinc-900 mv-6'>
                         I craft immersive web experience at the intersection of design and technology.
                     </p>
-                    <div className='flex flex-col md:flex-row items-center gap-4'>
+                    <div className='flex flex-col md:flex-row items-center gap-4 mb:'>
                         <button className='flex gap-2 items-center px-10 py-4 bg-black rounded-full text-slate-200 hover:text-white cursor-pointer'> 
                             View My Work
                             <FaArrowRight/>

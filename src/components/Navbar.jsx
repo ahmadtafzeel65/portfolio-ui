@@ -24,7 +24,7 @@ const Navbar = () => {
           <ThemeToggle/>
           {/*buttons */}
           <div>
-            <button className='px-2 py-4 border border-zinc-800 rounded-full flex items-center gap-2 cursor-pointer text-slate-500 hover:text-slate-800 hover:translate-y-1 transition duration-300'>
+            <button className='px-2 py-3 border border-zinc-800 rounded-full flex items-center gap-2 cursor-pointer text-slate-500 hover:text-slate-800 hover:translate-y-1 transition duration-300'>
               Resume
               <FaArrowRight className='text-gray-500 text-sm'/>
             </button>
