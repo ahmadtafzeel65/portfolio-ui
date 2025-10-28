@@ -10,7 +10,7 @@ const Contact = () => {
                 <p className='mb-2'>Have a project in mind or want to discuss potential opportunities?</p>
         </div>
         <div className='max-w-3xl mx-auto'>
-            <form className='space-y-6'>
+            <form className='space-y-6 px-6 mb-2'>
                 <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                     <div>
                         <input 

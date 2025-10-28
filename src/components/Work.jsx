@@ -5,12 +5,12 @@ const Work = () => {
   return (
     <div id='work' className='py-20'>
        <div className='max-w-7xl mx-auto px-6 py-6'>
-        <div className='mb-16 text-center '>
-            <h2 className='text-4xl sm:text-5xl font-bold text-slate-700'>
+        <div className='mb-12 sm:mb-16 text-center px-4'>
+            <h2 className='text-3xl sm:text-4xl md:text-5xl font-bold text-slate-700 leading-tight'>
                 Featured
                 <span className='text-teal-600'>Projects</span>
             </h2>
-            <p className='text-xl max-w-3xl mx-auto'>cutting-edge web applications built with modern technologies</p>
+            <p className='mt-3 text-base sm:text-lg md:text-xl text-slate-500 max-w-2xl mx-auto'>cutting-edge web applications built with modern technologies</p>
         </div>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 mb-12'>
             {
